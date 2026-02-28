@@ -1,0 +1,75 @@
+{
+  "trained_policy": {
+    "episodes": 200,
+    "reward": {
+      "mean": 392.22150000000124,
+      "std": 52.50515891557743,
+      "min": 11.100000000000044,
+      "max": 490.9000000000021
+    },
+    "kills": {
+      "mean": 20.695,
+      "std": 1.510620733341099,
+      "min": 5.0,
+      "max": 21.0
+    },
+    "steps": {
+      "mean": 298.72,
+      "std": 16.131075599599676,
+      "min": 73.0,
+      "max": 300.0
+    },
+    "survival_rate": 0.99,
+    "final_hp": {
+      "mean": 77.64,
+      "std": 16.65864340215013,
+      "min": 0.0,
+      "max": 100.0
+    },
+    "kill_distribution": {
+      "drone": 1675,
+      "phantom": 1063,
+      "sentinel": 1401
+    },
+    "total_kills": 4139
+  },
+  "random_baseline": {
+    "episodes": 200,
+    "reward": {
+      "mean": -84.85474999999998,
+      "std": 28.508683149831747,
+      "min": -158.10000000000002,
+      "max": -3.8999999999999844
+    },
+    "kills": {
+      "mean": 1.43,
+      "std": 1.2550298801223818,
+      "min": 0.0,
+      "max": 6.0
+    },
+    "steps": {
+      "mean": 40.28,
+      "std": 13.399686563498417,
+      "min": 22.0,
+      "max": 105.0
+    },
+    "survival_rate": 0.0,
+    "final_hp": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "kill_distribution": {
+      "drone": 187,
+      "phantom": 34,
+      "sentinel": 65
+    },
+    "total_kills": 286
+  },
+  "config": {
+    "model": "q_table.pkl",
+    "episodes": 200,
+    "seed": 123
+  }
+}
